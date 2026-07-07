@@ -182,6 +182,8 @@ We have pre-provisioned a dashboard that includes CPU & Memory Gauge panels and 
 3. Open the **`Local Services`** folder.
 4. Select the **`Local Services Resource Monitor`** dashboard to view the Gauges and time-series trends in real time.
 
+![Grafana Resource Monitor Dashboard](assets/grafana_dashboard.jpg)
+
 ### 2. Trace Distributed Requests (Log to Trace)
 
 1. Go to Grafana **Explore** and select **Loki** from the datasource dropdown.
@@ -189,6 +191,8 @@ We have pre-provisioned a dashboard that includes CPU & Memory Gauge panels and 
 3. Expand any log line. Under the fields, look for **TraceID** and click the blue **Tempo** button next to it.
 4. Grafana will open a split-pane window showing the complete trace spans (Order handler $\rightarrow$ Kafka
    publishing $\rightarrow$ Notification consume).
+
+![Grafana Distributed Tracing (Loki & Tempo)](assets/grafana_tracing.jpg)
 
 ### 3. Verify Scrape Targets
 
