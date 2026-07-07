@@ -1,0 +1,28 @@
+{
+  "$schema": "https://www.krakend.io/schema/v3.json",
+  "version": 3,
+  "name": "Local Gateway",
+  "port": 8000,
+  "timeout": "3s",
+  "cache_ttl": "0s",
+  "endpoints": [
+    {
+      "endpoint": "/api/v1/orders",
+      "method": "POST",
+      "output_encoding": "no-op",
+      "input_headers": [
+        "*"
+      ],
+      "backend": [
+        {
+          "url_pattern": "/orders",
+          "method": "POST",
+          "encoding": "no-op",
+          "host": [
+            "http://order-service:8081"
+          ]
+        }
+      ]
+    }
+  ]
+}
